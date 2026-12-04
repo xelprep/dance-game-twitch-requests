@@ -38,7 +38,7 @@
     "esbuild@0.28.2": true
   },
   "devDependencies": {
-    "@yao-pkg/pkg": "^6.23.0",
+    "@yao-pkg/pkg": "^6.26.1",
     "prettier": "^3.10.1",
     "resedit": "^3.1.0"
   }
