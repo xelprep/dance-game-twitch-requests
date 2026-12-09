@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@yao-pkg/pkg": "^6.26.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "resedit": "^3.1.0"
   }
 }
